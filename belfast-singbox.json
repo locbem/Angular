@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "qygiq-2a04-4e41-4c-304a--4a95-b04a.run.pinggy-free.link",
-        "override_port": 39065
+        "override_address": "ftobi-2a04-4e41-2c-1572--ff3f-9572.run.pinggy-free.link",
+        "override_port": 42819
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "qygiq-2a04-4e41-4c-304a--4a95-b04a.run.pinggy-free.link",
-        "override_port": 39065
+        "override_address": "ftobi-2a04-4e41-2c-1572--ff3f-9572.run.pinggy-free.link",
+        "override_port": 42819
       },
       {
         "ip_is_private": true,
