@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "zpdlt-2606-54c1-1-15c--58e-48.run.pinggy-free.link",
-        "override_port": 45301
+        "override_address": "iekoc-2606-54c1-1-9ba--2c7-70.run.pinggy-free.link",
+        "override_port": 34011
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "zpdlt-2606-54c1-1-15c--58e-48.run.pinggy-free.link",
-        "override_port": 45301
+        "override_address": "iekoc-2606-54c1-1-9ba--2c7-70.run.pinggy-free.link",
+        "override_port": 34011
       },
       {
         "ip_is_private": true,
