@@ -1,0 +1,90 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "hosts",
+        "tag": "hosts",
+        "predefined": {
+          "blhxusgate.yo-star.com": "198.18.0.2"
+        }
+      },
+      {
+        "type": "local",
+        "tag": "local"
+      }
+    ],
+    "rules": [
+      {
+        "domain": [
+          "blhxusgate.yo-star.com"
+        ],
+        "server": "hosts"
+      }
+    ],
+    "final": "local",
+    "strategy": "ipv4_only"
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "address": [
+        "172.19.0.1/30"
+      ],
+      "mtu": 9000,
+      "auto_route": true,
+      "strict_route": true,
+      "stack": "gvisor"
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "hijack-dns",
+        "protocol": "dns"
+      },
+      {
+        "ip_cidr": [
+          "198.18.0.2/32"
+        ],
+        "network": "icmp",
+        "action": "reject"
+      },
+      {
+        "port": [
+          20000
+        ],
+        "action": "route",
+        "outbound": "direct",
+        "override_address": "pyhpe-2a04-4e41-c-2dc4--35b1-2dc4.run.pinggy-free.link",
+        "override_port": 45803
+      },
+      {
+        "ip_cidr": [
+          "198.18.0.2/32"
+        ],
+        "action": "route",
+        "outbound": "direct",
+        "override_address": "pyhpe-2a04-4e41-c-2dc4--35b1-2dc4.run.pinggy-free.link",
+        "override_port": 45803
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "direct",
+    "auto_detect_interface": true,
+    "default_domain_resolver": "local"
+  }
+}
