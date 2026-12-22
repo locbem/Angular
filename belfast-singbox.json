@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "uzgka-2606-54c1-1-15c--58d-50.run.pinggy-free.link",
-        "override_port": 39417
+        "override_address": "orrni-2a04-4e41-8-42b7--568c-42b7.run.pinggy-free.link",
+        "override_port": 33977
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "uzgka-2606-54c1-1-15c--58d-50.run.pinggy-free.link",
-        "override_port": 39417
+        "override_address": "orrni-2a04-4e41-8-42b7--568c-42b7.run.pinggy-free.link",
+        "override_port": 33977
       },
       {
         "ip_is_private": true,
