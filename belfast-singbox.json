@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "pyhpe-2a04-4e41-c-2dc4--35b1-2dc4.run.pinggy-free.link",
-        "override_port": 45803
+        "override_address": "zpdlt-2606-54c1-1-15c--58e-48.run.pinggy-free.link",
+        "override_port": 45301
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "pyhpe-2a04-4e41-c-2dc4--35b1-2dc4.run.pinggy-free.link",
-        "override_port": 45803
+        "override_address": "zpdlt-2606-54c1-1-15c--58e-48.run.pinggy-free.link",
+        "override_port": 45301
       },
       {
         "ip_is_private": true,
