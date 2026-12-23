@@ -162,8 +162,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "rdmdm-87-81-243-42.run.pinggy-free.link",
-        "override_port": 36259
+        "override_address": "vwiig-2a04-4e41-8-5f6--8595-85f6.run.pinggy-free.link",
+        "override_port": 40877
       },
       {
         "ip_is_private": true,
