@@ -162,8 +162,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "lyzin-2606-54c1-1-eff--23c-76.run.pinggy-free.link",
-        "override_port": 35361
+        "override_address": "rncab-87-81-232-98.run.pinggy-free.link",
+        "override_port": 38717
       },
       {
         "ip_is_private": true,
