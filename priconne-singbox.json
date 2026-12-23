@@ -162,8 +162,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "tmhcr-2606-54c1-1-daa--4cf-b.run.pinggy-free.link",
-        "override_port": 36083
+        "override_address": "whfwc-2606-54c1-1-daa--4d0-1.run.pinggy-free.link",
+        "override_port": 39903
       },
       {
         "ip_is_private": true,
