@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "owvhf-87-81-230-11.run.pinggy-free.link",
-        "override_port": 34987
+        "override_address": "oqhoh-87-81-244-86.run.pinggy-free.link",
+        "override_port": 35761
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "owvhf-87-81-230-11.run.pinggy-free.link",
-        "override_port": 34987
+        "override_address": "oqhoh-87-81-244-86.run.pinggy-free.link",
+        "override_port": 35761
       },
       {
         "ip_is_private": true,
