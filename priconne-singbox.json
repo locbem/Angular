@@ -162,8 +162,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "xnwjg-2606-54c1-1-230--11-235.run.pinggy-free.link",
-        "override_port": 34615
+        "override_address": "ppnvk-2606-54c1-1-15c--3ee-60.run.pinggy-free.link",
+        "override_port": 36325
       },
       {
         "ip_is_private": true,
