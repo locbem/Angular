@@ -1,1 +1,1 @@
-tcp://gouxs-87-81-226-81.run.pinggy-free.link:46305
+tcp://istmp-2a04-4e41-24-1d19--63eb-1d19.run.pinggy-free.link:35113
