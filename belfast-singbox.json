@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "bkrbd-2a04-4e41-4c-4507--a241-4507.run.pinggy-free.link",
-        "override_port": 46357
+        "override_address": "owvhf-87-81-230-11.run.pinggy-free.link",
+        "override_port": 34987
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "bkrbd-2a04-4e41-4c-4507--a241-4507.run.pinggy-free.link",
-        "override_port": 46357
+        "override_address": "owvhf-87-81-230-11.run.pinggy-free.link",
+        "override_port": 34987
       },
       {
         "ip_is_private": true,
