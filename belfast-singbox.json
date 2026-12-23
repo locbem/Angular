@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "hnzyf-2a04-4e41-14-6f55--bb0c-6f55.run.pinggy-free.link",
-        "override_port": 34623
+        "override_address": "eziez-2606-54c1-1-eff--5de-3.run.pinggy-free.link",
+        "override_port": 42467
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "hnzyf-2a04-4e41-14-6f55--bb0c-6f55.run.pinggy-free.link",
-        "override_port": 34623
+        "override_address": "eziez-2606-54c1-1-eff--5de-3.run.pinggy-free.link",
+        "override_port": 42467
       },
       {
         "ip_is_private": true,
