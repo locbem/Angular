@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "agkop-2a04-4e41-8-7101--1541-7101.run.pinggy-free.link",
-        "override_port": 44717
+        "override_address": "pyyfm-2a04-4e41-8-5748--35a3-d748.run.pinggy-free.link",
+        "override_port": 33449
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "agkop-2a04-4e41-8-7101--1541-7101.run.pinggy-free.link",
-        "override_port": 44717
+        "override_address": "pyyfm-2a04-4e41-8-5748--35a3-d748.run.pinggy-free.link",
+        "override_port": 33449
       },
       {
         "ip_is_private": true,
