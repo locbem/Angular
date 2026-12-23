@@ -11,7 +11,18 @@
         "predefined": {
           "l3-prod-all-gs-gzlj.bilibiligame.net": "198.18.0.2",
           "l1-prod-uo-gs-gzlj.bilibiligame.net": "198.18.0.3",
-          "line1-sdk-center-login-sh.biligame.net": "198.18.0.4"
+          "line1-sdk-center-login-sh.biligame.net": "198.18.0.4",
+          "api.biligame.net": "198.18.0.5",
+          "gameinfoc.biligame.net": "198.18.0.6",
+          "gpapi.biligame.net": "198.18.0.7",
+          "line1-log.biligame.net": "198.18.0.8",
+          "line3-sdk-center-login-sh.biligame.net": "198.18.0.9",
+          "line3-sdkcenter-login.bilibiligame.net": "198.18.0.10",
+          "line1-sdk-app-api.biligame.net": "198.18.0.11",
+          "line3-sdk-app-api.biligame.net": "198.18.0.12",
+          "line1-realtime-api.biligame.net": "198.18.0.13",
+          "line3-realtime-api.biligame.net": "198.18.0.14",
+          "pinterface.biligame.net": "198.18.0.15"
         }
       },
       {
@@ -24,7 +35,18 @@
         "domain": [
           "l3-prod-all-gs-gzlj.bilibiligame.net",
           "l1-prod-uo-gs-gzlj.bilibiligame.net",
-          "line1-sdk-center-login-sh.biligame.net"
+          "line1-sdk-center-login-sh.biligame.net",
+          "api.biligame.net",
+          "gameinfoc.biligame.net",
+          "gpapi.biligame.net",
+          "line1-log.biligame.net",
+          "line3-sdk-center-login-sh.biligame.net",
+          "line3-sdkcenter-login.bilibiligame.net",
+          "line1-sdk-app-api.biligame.net",
+          "line3-sdk-app-api.biligame.net",
+          "line1-realtime-api.biligame.net",
+          "line3-realtime-api.biligame.net",
+          "pinterface.biligame.net"
         ],
         "server": "hosts"
       }
@@ -61,7 +83,18 @@
         "ip_cidr": [
           "198.18.0.2/32",
           "198.18.0.3/32",
-          "198.18.0.4/32"
+          "198.18.0.4/32",
+          "198.18.0.5/32",
+          "198.18.0.6/32",
+          "198.18.0.7/32",
+          "198.18.0.8/32",
+          "198.18.0.9/32",
+          "198.18.0.10/32",
+          "198.18.0.11/32",
+          "198.18.0.12/32",
+          "198.18.0.13/32",
+          "198.18.0.14/32",
+          "198.18.0.15/32"
         ],
         "network": "icmp",
         "action": "reject"
@@ -70,7 +103,18 @@
         "ip_cidr": [
           "198.18.0.2/32",
           "198.18.0.3/32",
-          "198.18.0.4/32"
+          "198.18.0.4/32",
+          "198.18.0.5/32",
+          "198.18.0.6/32",
+          "198.18.0.7/32",
+          "198.18.0.8/32",
+          "198.18.0.9/32",
+          "198.18.0.10/32",
+          "198.18.0.11/32",
+          "198.18.0.12/32",
+          "198.18.0.13/32",
+          "198.18.0.14/32",
+          "198.18.0.15/32"
         ],
         "action": "route",
         "outbound": "direct",
