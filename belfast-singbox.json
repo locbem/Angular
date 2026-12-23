@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "eziez-2606-54c1-1-eff--5de-3.run.pinggy-free.link",
-        "override_port": 42467
+        "override_address": "dqeyi-2606-54c1-1-516--57f-46.run.pinggy-free.link",
+        "override_port": 33711
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "eziez-2606-54c1-1-eff--5de-3.run.pinggy-free.link",
-        "override_port": 42467
+        "override_address": "dqeyi-2606-54c1-1-516--57f-46.run.pinggy-free.link",
+        "override_port": 33711
       },
       {
         "ip_is_private": true,
