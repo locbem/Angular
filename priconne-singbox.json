@@ -15,22 +15,11 @@
         }
       },
       {
-        "type": "fakeip",
-        "tag": "fakeip",
-        "inet4_range": "198.18.0.0/15"
-      },
-      {
         "type": "local",
         "tag": "local"
       }
     ],
     "rules": [
-      {
-        "domain_suffix": [
-          "patch-gzlj.bilibiligame.net"
-        ],
-        "server": "local"
-      },
       {
         "domain": [
           "l3-prod-all-gs-gzlj.bilibiligame.net",
@@ -38,13 +27,6 @@
           "line1-sdk-center-login-sh.biligame.net"
         ],
         "server": "hosts"
-      },
-      {
-        "domain_suffix": [
-          "biligame.net",
-          "bilibiligame.net"
-        ],
-        "server": "fakeip"
       }
     ],
     "final": "local",
@@ -77,14 +59,18 @@
       },
       {
         "ip_cidr": [
-          "198.18.0.0/15"
+          "198.18.0.2/32",
+          "198.18.0.3/32",
+          "198.18.0.4/32"
         ],
         "network": "icmp",
         "action": "reject"
       },
       {
         "ip_cidr": [
-          "198.18.0.0/15"
+          "198.18.0.2/32",
+          "198.18.0.3/32",
+          "198.18.0.4/32"
         ],
         "action": "route",
         "outbound": "direct",
