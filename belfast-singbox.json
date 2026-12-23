@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "sgwmt-2a04-4e41-20-8dd--5acd-88dd.run.pinggy-free.link",
-        "override_port": 33137
+        "override_address": "bslgi-2a04-4e41-4c-79df--a452-f9df.run.pinggy-free.link",
+        "override_port": 37453
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "sgwmt-2a04-4e41-20-8dd--5acd-88dd.run.pinggy-free.link",
-        "override_port": 33137
+        "override_address": "bslgi-2a04-4e41-4c-79df--a452-f9df.run.pinggy-free.link",
+        "override_port": 37453
       },
       {
         "ip_is_private": true,
