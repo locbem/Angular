@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "pyyfm-2a04-4e41-8-5748--35a3-d748.run.pinggy-free.link",
-        "override_port": 33449
+        "override_address": "gouxs-87-81-226-81.run.pinggy-free.link",
+        "override_port": 46305
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "pyyfm-2a04-4e41-8-5748--35a3-d748.run.pinggy-free.link",
-        "override_port": 33449
+        "override_address": "gouxs-87-81-226-81.run.pinggy-free.link",
+        "override_port": 46305
       },
       {
         "ip_is_private": true,
