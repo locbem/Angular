@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "rmyej-2a04-4e41-8-39bc--e40-b9bc.run.pinggy-free.link",
-        "override_port": 44153
+        "override_address": "vjlub-2a04-4e41-24-22b9--7a11-a2b9.run.pinggy-free.link",
+        "override_port": 43087
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "rmyej-2a04-4e41-8-39bc--e40-b9bc.run.pinggy-free.link",
-        "override_port": 44153
+        "override_address": "vjlub-2a04-4e41-24-22b9--7a11-a2b9.run.pinggy-free.link",
+        "override_port": 43087
       },
       {
         "ip_is_private": true,
