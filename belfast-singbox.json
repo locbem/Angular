@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "jxric-2a04-4e41-4-4d57--82a3-cd57.run.pinggy-free.link",
-        "override_port": 46207
+        "override_address": "sprbn-2a04-4e41-28-7b41--7db0-fb41.run.pinggy-free.link",
+        "override_port": 40619
       },
       {
         "ip_cidr": [
@@ -75,8 +75,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "jxric-2a04-4e41-4-4d57--82a3-cd57.run.pinggy-free.link",
-        "override_port": 46207
+        "override_address": "sprbn-2a04-4e41-28-7b41--7db0-fb41.run.pinggy-free.link",
+        "override_port": 40619
       },
       {
         "ip_is_private": true,
