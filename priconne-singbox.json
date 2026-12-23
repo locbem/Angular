@@ -1,0 +1,89 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "type": "hosts",
+        "tag": "hosts",
+        "predefined": {
+          "l3-prod-all-gs-gzlj.bilibiligame.net": "198.18.0.2",
+          "l1-prod-uo-gs-gzlj.bilibiligame.net": "198.18.0.3",
+          "line1-sdk-center-login-sh.biligame.net": "198.18.0.4"
+        }
+      },
+      {
+        "type": "local",
+        "tag": "local"
+      }
+    ],
+    "rules": [
+      {
+        "domain": [
+          "l3-prod-all-gs-gzlj.bilibiligame.net",
+          "l1-prod-uo-gs-gzlj.bilibiligame.net",
+          "line1-sdk-center-login-sh.biligame.net"
+        ],
+        "server": "hosts"
+      }
+    ],
+    "final": "local",
+    "strategy": "ipv4_only"
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "address": [
+        "172.19.0.1/30"
+      ],
+      "mtu": 9000,
+      "auto_route": true,
+      "strict_route": true,
+      "stack": "gvisor"
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "action": "hijack-dns",
+        "protocol": "dns"
+      },
+      {
+        "ip_cidr": [
+          "198.18.0.2/32",
+          "198.18.0.3/32",
+          "198.18.0.4/32"
+        ],
+        "network": "icmp",
+        "action": "reject"
+      },
+      {
+        "ip_cidr": [
+          "198.18.0.2/32",
+          "198.18.0.3/32",
+          "198.18.0.4/32"
+        ],
+        "action": "route",
+        "outbound": "direct",
+        "override_address": "teeqf-2606-54c1-1-230--170-e9.run.pinggy-free.link",
+        "override_port": 33373
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "direct",
+    "auto_detect_interface": true,
+    "default_domain_resolver": "local"
+  }
+}
