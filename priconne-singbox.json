@@ -162,8 +162,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "whfwc-2606-54c1-1-daa--4d0-1.run.pinggy-free.link",
-        "override_port": 39903
+        "override_address": "kertl-2606-54c1-1-516--3ff-24.run.pinggy-free.link",
+        "override_port": 40611
       },
       {
         "ip_is_private": true,
