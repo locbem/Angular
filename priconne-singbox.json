@@ -22,7 +22,16 @@
           "line3-sdk-app-api.biligame.net": "198.18.0.12",
           "line1-realtime-api.biligame.net": "198.18.0.13",
           "line3-realtime-api.biligame.net": "198.18.0.14",
-          "pinterface.biligame.net": "198.18.0.15"
+          "pinterface.biligame.net": "198.18.0.15",
+          "line2-sdk-center-login-sh.biligame.net": "198.18.0.16",
+          "line2-sdkcenter-login.bilibiligame.net": "198.18.0.17",
+          "line1-sdkcenter-login.bilibiligame.net": "198.18.0.18",
+          "static.biligame.net": "198.18.0.19",
+          "line3-sdk-svr-pay.biligame.net": "198.18.0.20",
+          "line3-sdk-pay-sh.biligame.net": "198.18.0.21",
+          "line3-pay.biligame.net": "198.18.0.22",
+          "l2-prod-all-gs-gzlj.bilibiligame.net": "198.18.0.23",
+          "l2-prod-uo-gs-gzlj.bilibiligame.net": "198.18.0.24"
         }
       },
       {
@@ -46,7 +55,16 @@
           "line3-sdk-app-api.biligame.net",
           "line1-realtime-api.biligame.net",
           "line3-realtime-api.biligame.net",
-          "pinterface.biligame.net"
+          "pinterface.biligame.net",
+          "line2-sdk-center-login-sh.biligame.net",
+          "line2-sdkcenter-login.bilibiligame.net",
+          "line1-sdkcenter-login.bilibiligame.net",
+          "static.biligame.net",
+          "line3-sdk-svr-pay.biligame.net",
+          "line3-sdk-pay-sh.biligame.net",
+          "line3-pay.biligame.net",
+          "l2-prod-all-gs-gzlj.bilibiligame.net",
+          "l2-prod-uo-gs-gzlj.bilibiligame.net"
         ],
         "server": "hosts"
       }
@@ -94,7 +112,16 @@
           "198.18.0.12/32",
           "198.18.0.13/32",
           "198.18.0.14/32",
-          "198.18.0.15/32"
+          "198.18.0.15/32",
+          "198.18.0.16/32",
+          "198.18.0.17/32",
+          "198.18.0.18/32",
+          "198.18.0.19/32",
+          "198.18.0.20/32",
+          "198.18.0.21/32",
+          "198.18.0.22/32",
+          "198.18.0.23/32",
+          "198.18.0.24/32"
         ],
         "network": "icmp",
         "action": "reject"
@@ -114,7 +141,16 @@
           "198.18.0.12/32",
           "198.18.0.13/32",
           "198.18.0.14/32",
-          "198.18.0.15/32"
+          "198.18.0.15/32",
+          "198.18.0.16/32",
+          "198.18.0.17/32",
+          "198.18.0.18/32",
+          "198.18.0.19/32",
+          "198.18.0.20/32",
+          "198.18.0.21/32",
+          "198.18.0.22/32",
+          "198.18.0.23/32",
+          "198.18.0.24/32"
         ],
         "action": "route",
         "outbound": "direct",
