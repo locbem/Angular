@@ -162,8 +162,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "rncab-87-81-232-98.run.pinggy-free.link",
-        "override_port": 38717
+        "override_address": "ypgbz-87-81-228-110.run.pinggy-free.link",
+        "override_port": 34479
       },
       {
         "ip_is_private": true,
