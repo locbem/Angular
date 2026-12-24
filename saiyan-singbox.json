@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "udjlv-104-29-192-130.run.pinggy-free.link",
-        "override_port": 46215
+        "override_address": "doyki-2606-54c1-1-9ba--2c7-29.run.pinggy-free.link",
+        "override_port": 38677
       },
       {
         "ip_is_private": true,
