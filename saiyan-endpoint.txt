@@ -1,1 +1,1 @@
-tcp://doyki-2606-54c1-1-9ba--2c7-29.run.pinggy-free.link:38677
+tcp://vnfzl-2606-54c1-1-cd8--4d2-4c.run.pinggy-free.link:39541
