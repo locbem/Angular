@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "phscz-2a04-4e41-c-3455--a104-3455.run.pinggy-free.link",
-        "override_port": 42411
+        "override_address": "trrrm-2a04-4e41-c-276e--ec14-a76e.run.pinggy-free.link",
+        "override_port": 46859
       },
       {
         "ip_is_private": true,
