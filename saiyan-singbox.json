@@ -66,8 +66,8 @@
         ],
         "action": "route",
         "outbound": "direct",
-        "override_address": "ianjt-2a04-4e41-14-2bc9--727e-2bc9.run.pinggy-free.link",
-        "override_port": 41027
+        "override_address": "ngqun-2a04-4e41-28-781--9f66-8781.run.pinggy-free.link",
+        "override_port": 38279
       },
       {
         "ip_is_private": true,
